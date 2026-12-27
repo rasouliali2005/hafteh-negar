@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هفته‌نگار</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+ <header>
+  <div class="brand">
+   <span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+   <div><h1>هفته‌نگار</h1><small>پیگیری عادت‌های هفتگی</small></div>
+  </div>
+  <span class="chip muted" id="range"></span>
+ </header>
+
+ <section class="stats" id="stats" aria-label="خلاصه هفته" aria-live="polite"></section>
+
+ <form id="form" novalidate>
+  <input id="title" maxlength="60" autocomplete="off" aria-label="عنوان عادت" aria-describedby="error" placeholder="عادت تازه؛ مثلاً ۳۰ دقیقه مطالعه">
+  <button class="add">+ افزودن</button>
+ </form>
+ <p id="error" role="alert"></p>
+
+ <section class="board" aria-label="عادت‌ها">
+  <ul id="list"></ul>
+  <div class="foot"><button class="reset" id="reset" type="button">↻ ریست هفته</button></div>
+ </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
